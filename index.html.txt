@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oratile Matlala - Professional Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {
+font-family: 'Inter', sans-serif;
+}
+html {
+scroll-behavior: smooth;
+}
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Header -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+<nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+<a href="#" class="text-2xl font-bold text-gray-900">Oratile Matlala</a>
+<div class="space-x-4 md:space-x-8 hidden md:flex">
+<a href="#bio" class="text-gray-600 hover:text-gray-900 transition-colors duration-200">Bio</a>
+<a href="#portfolio" class="text-gray-600 hover:text-gray-900 transition-colors duration-200">Portfolio</a>
+<a href="#elevator-pitch" class="text-gray-600 hover:text-gray-900 transition-colors duration-200">Elevator Pitch</a>
+</div>
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-200">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+</svg>
+</button>
+</nav>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-white shadow-sm border-t border-gray-100">
+<div class="px-4 py-2 space-y-2">
+<a href="#bio" class="block text-gray-600 hover:bg-gray-50 p-2 rounded-md">Bio</a>
+<a href="#portfolio" class="block text-gray-600 hover:bg-gray-50 p-2 rounded-md">Portfolio</a>
+<a href="#elevator-pitch" class="block text-gray-600 hover:bg-gray-50 p-2 rounded-md">Elevator Pitch</a>
+</div>
+</div>
+</header>
+
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="py-20 bg-gray-100">
+<div class="container mx-auto px-4 text-center">
+<h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+Oratile Matlala
+</h1>
+<p class="mt-4 text-lg md:text-xl text-gray-600">
+Software Developer
+</p>
+</div>
+</section>
+
+<!-- Bio Section -->
+<section id="bio" class="py-16 md:py-24">
+<div class="container mx-auto px-4 max-w-4xl">
+<h2 class="text-3xl font-bold text-gray-900 mb-6">Bio</h2>
+<div class="bg-white p-8 rounded-lg shadow-md">
+<p class="text-gray-700 leading-relaxed">
+Oratile Matlala is a passionate and detail-oriented Software Developer with a keen interest in building innovative and scalable solutions. They are driven by the challenge of transforming complex problems into elegant, user-friendly applications. With a commitment to writing clean, efficient code, they are always eager to learn new technologies to stay ahead of the curve in the fast-paced tech industry. Oratile is currently focused on leveraging technology to create meaningful impact and is always open to collaborating on exciting new projects.
+</p>
+</div>
+</div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="py-16 md:py-24 bg-gray-100">
+<div class="container mx-auto px-4 max-w-4xl">
+<h2 class="text-3xl font-bold text-gray-900 mb-6">Portfolio</h2>
+<div class="bg-white p-8 rounded-lg shadow-md">
+<h3 class="text-2xl font-semibold text-gray-800 mb-4">Agile Task Manager</h3>
+<p class="text-gray-700 leading-relaxed mb-4">
+**Project Overview:** Developed a web-based task management system using Agile methodologies to enhance team productivity and collaboration. The system allows users to create, assign, and track tasks, as well as monitor progress and deadlines.
+</p>
+<div class="flex flex-col md:flex-row md:space-x-8 space-y-4 md:space-y-0 text-gray-700 mb-4">
+<div class="flex-1">
+<h4 class="font-bold text-gray-900 mb-2">Key Features:</h4>
+<ul class="list-disc list-inside space-y-1">
+<li>User authentication and authorization</li>
+<li>Task creation, assignment, and tracking</li>
+<li>Real-time progress updates and notifications</li>
+<li>Customizable dashboards and reporting</li>
+<li>Integration with popular project management tools</li>
+</ul>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-gray-900 mb-2">Technologies Used:</h4>
+<ul class="list-disc list-inside space-y-1">
+<li>**Front-end:** HTML5, CSS3, JavaScript (React or Angular)</li>
+<li>**Back-end:** Node.js, Express.js</li>
+<li>**Database:** MongoDB or MySQL</li>
+<li>**APIs:** RESTful APIs for data integration</li>
+</ul>
+</div>
+</div>
+<div class="mb-4">
+<p class="font-bold text-gray-900">My Role:</p>
+<p class="text-gray-700">Lead Developer/Team Lead</p>
+</div>
+<div class="mb-6">
+<p class="font-bold text-gray-900">Responsibilities:</p>
+<ul class="list-disc list-inside space-y-1 text-gray-700">
+<li>Designed and implemented the system's architecture</li>
+<li>Developed key features, including user authentication and task tracking</li>
+<li>Collaborated with team members to ensure timely delivery and high-quality code</li>
+<li>Conducted testing and debugging to ensure system stability and performance</li>
+</ul>
+</div>
+<div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
+<a href="https://youtu.be/your-video-id" target="_blank" class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-md hover:bg-blue-700 transition-colors duration-200 text-center">
+Watch Project Video
+</a>
+<a href="link-to-slide-deck.pdf" target="_blank" class="bg-gray-200 text-gray-800 font-semibold py-2 px-6 rounded-md hover:bg-gray-300 transition-colors duration-200 text-center">
+View Slide Deck
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Elevator Pitch Section -->
+<section id="elevator-pitch" class="py-16 md:py-24">
+<div class="container mx-auto px-4 max-w-4xl">
+<h2 class="text-3xl font-bold text-gray-900 mb-6">Elevator Pitch</h2>
+<div class="bg-white p-8 rounded-lg shadow-md">
+<p class="text-gray-700 leading-relaxed">
+This page is a placeholder for your elevator pitch. When you are ready, you can add a video or a transcript of your pitch here.
+</p>
+</div>
+</div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-6 mt-12">
+<div class="container mx-auto px-4 text-center">
+<p>&copy; 2024 Oratile Matlala. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+// Smooth scrolling for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+document.querySelector(this.getAttribute('href')).scrollIntoView({
+behavior: 'smooth'
+});
+});
+});
+
+// Mobile menu toggle
+const mobileMenuButton = document.getElementById('mobile-menu-button');
+const mobileMenu = document.getElementById('mobile-menu');
+
+mobileMenuButton.addEventListener('click', () => {
+mobileMenu.classList.toggle('hidden');
+});
+
+// Close mobile menu on link click
+document.querySelectorAll('#mobile-menu a').forEach(link => {
+link.addEventListener('click', () => {
+mobileMenu.classList.add('hidden');
+});
+});
+</script>
+</body>
+</html>
